@@ -18,6 +18,7 @@ test:
 	$(CXX) $(CXXFLAGS) $(SAN) tests/test_bits.cpp -o build/tests_bits
 	$(CXX) $(CXXFLAGS) $(SAN) tests/test_walkers.cpp -o build/tests_walkers
 	$(CXX) $(CXXFLAGS) $(SAN) tests/test_time.cpp -o build/tests_time
+	$(CXX) $(CXXFLAGS) $(SAN) tests/test_edges.cpp -o build/tests_edges
 	$(CXX) $(CXXFLAGS) $(SAN) tests/test_corpus.cpp -o build/tests_corpus
 	./build/tests
 	./build/tests_identifier
@@ -26,6 +27,7 @@ test:
 	./build/tests_bits
 	./build/tests_walkers
 	./build/tests_time
+	./build/tests_edges
 	./build/tests_corpus
 
 # The corpus is written out first: a fuzzer that starts from the encodings that
